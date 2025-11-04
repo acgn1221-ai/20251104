@@ -1,0 +1,33 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+/* quiz UI container (p5 canvas covers whole viewport) */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #f6f9ff 0%, #eaf6ff 50%, #fff9f0 100%);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* hide default cursor so p5 can draw a custom one */
+body, canvas {
+  cursor: none;
+}
+
+/* option styles (for reference if needed) */
+.option {
+  user-select: none;
+}
+
+/* small responsive tweaks */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+}
